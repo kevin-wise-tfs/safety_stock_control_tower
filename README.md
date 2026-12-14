@@ -114,7 +114,7 @@ python refresh.py --start-date 2025-11-29 --lead-time-start-date 2025-01-01
 | PO history | Order creation on or after `ICT_LEAD_TIME_START_DATE`, matched to the first receipt; the receipt extract has no independent lower-date filter. |
 | Safety-stock changes | All matching Safety Stock change records; older records are needed to reconstruct the setting before inventory history starts. |
 
-There is no explicit upper-date parameter: extracts use available records through refresh time. Inventory history and WO/PO history have independent start dates.
+There is no explicit upper-date parameter or completion-date cutoff. All available matching records can enter the extracts subject to their lower-date filters. Inventory history and WO/PO history have independent start dates.
 
 ## Metric definitions
 
