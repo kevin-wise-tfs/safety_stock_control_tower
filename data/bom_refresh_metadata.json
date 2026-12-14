@@ -1,0 +1,11 @@
+{
+  "platform": "Biosciences",
+  "fg_refreshed_at_utc": "2026-12-08T18:14:37.770039+00:00",
+  "lead_time_start_date": "2025-01-01",
+  "bom_rows": 291491,
+  "component_keys": 16512,
+  "po_iqr_multiplier": 3.0,
+  "po_iqr_min_records": 20,
+  "po_iqr_min_buffer_days": 7.0,
+  "refreshed_at_utc": "2026-12-08T18:14:37.770039+00:00"
+}

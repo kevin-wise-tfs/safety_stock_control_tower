@@ -1,0 +1,260 @@
+{
+  "scope": {
+    "platform": "Biosciences",
+    "start_date": "2025-11-29",
+    "through": "2026-11-19",
+    "saved_extract_refreshed_at_utc": "2026-11-19T18:21:18.253676+00:00",
+    "current_sku_branches": 3627,
+    "matched_wos": 3404,
+    "wo_sku_branches": 393
+  },
+  "coverage": {
+    "Qualifying capture": 3375,
+    "No qualifying capture; saved combined endpoint": 29
+  },
+  "capture_usable_wos": 3375,
+  "capture_before_start_wos": 0,
+  "missing_qualifying_capture_but_other_status_exists": 22,
+  "first_qualifying_capture_precedes_first_positive_capture": 0,
+  "no_positive_qualifying_capture": 0,
+  "live_endpoints_disagree_with_saved_ends": null,
+  "iz_evidence_status": "Portfolio IZ re-extraction timed out; policy comparison uses saved combined WO ends. Target IZ verified independently by raw trace.",
+  "capture_end_same_as_saved": 3326,
+  "capture_end_earlier_than_saved": 49,
+  "capture_end_later_than_saved": 0,
+  "earlier_end_day_reductions": {
+    "count": 49.0,
+    "mean": 75.91836734693878,
+    "std": 73.18208932026272,
+    "min": 1.0,
+    "25%": 12.0,
+    "50%": 65.0,
+    "75%": 121.0,
+    "max": 269.0
+  },
+  "lost_wo_duration_summary": {
+    "count": 29.0,
+    "mean": 27.655172413793103,
+    "std": 46.98500966270972,
+    "min": 0.0,
+    "25%": 4.0,
+    "50%": 14.0,
+    "75%": 25.0,
+    "max": 228.0
+  },
+  "endpoint_coverage_by_branch": {
+    "GB01": {
+      "size": 305,
+      "sum": 293
+    },
+    "LT02": {
+      "size": 1679,
+      "sum": 1677
+    },
+    "US02": {
+      "size": 106,
+      "sum": 102
+    },
+    "US03": {
+      "size": 1286,
+      "sum": 1276
+    },
+    "US39": {
+      "size": 28,
+      "sum": 27
+    }
+  },
+  "sku_branches_losing_all_wo_observations": 0,
+  "lost_all_wo_examples": [],
+  "selected_source_changes": 0,
+  "source_change_pairs": {},
+  "original_selected_source_counts": {
+    "Internal Transit": 2726,
+    "WO": 645,
+    "PO": 256
+  },
+  "capture_only_selected_source_counts": {
+    "Internal Transit": 2726,
+    "WO": 645,
+    "PO": 256
+  },
+  "ss97_original_recomputation_max_abs_error": 0.0,
+  "ss97_becomes_unavailable": 0,
+  "ss97_increases": 12,
+  "ss97_decreases": 42,
+  "target_endpoint_coverage": {
+    "Qualifying capture": 82,
+    "No qualifying capture; saved combined endpoint": 1
+  },
+  "target_group_statistics": {
+    "Original count": 83.0,
+    "Original mean": 3.0120481927710845,
+    "Original std": 13.867398138064702,
+    "Capture count": 82.0,
+    "Capture mean": 1.5,
+    "Capture std": 1.6043921197992945
+  },
+  "target_ss_scenario": {
+    "Original SS 97": 819.8730369971012,
+    "Capture-only SS 97": 126.41727668368806,
+    "Delta SS 97": -693.4557603134131,
+    "Original SS 99": 1014.074141836642,
+    "Capture-only SS 99": 156.36139448599718,
+    "Delta SS 99": -857.7127473506448
+  },
+  "target_missing_capture_wos": [
+    {
+      "WO Number": "3375099",
+      "WO Start Date": "2025-12-01T00:00:00.000",
+      "WO End Date": "2026-04-07T00:00:00.000",
+      "Lead Time Days": 127,
+      "FirstAnyCaptureKey": null
+    }
+  ],
+  "target_trace": [
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "IG4E13C0",
+      "TransactionType": "IT",
+      "FirstDateKey": 20251201,
+      "LastDateKey": 20251201,
+      "RecordCount": 1,
+      "MaxQtyOnHand": null
+    },
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "IG4E13C0",
+      "TransactionType": "RT",
+      "FirstDateKey": 20251203,
+      "LastDateKey": 20251203,
+      "RecordCount": 1,
+      "MaxQtyOnHand": null
+    },
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "IG4G12E0",
+      "TransactionType": "IT",
+      "FirstDateKey": 20260317,
+      "LastDateKey": 20260317,
+      "RecordCount": 1,
+      "MaxQtyOnHand": null
+    },
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "IG4G12E0",
+      "TransactionType": "IZ",
+      "FirstDateKey": 20260407,
+      "LastDateKey": 20260407,
+      "RecordCount": 1,
+      "MaxQtyOnHand": null
+    },
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "IG4G12E0",
+      "TransactionType": "RT",
+      "FirstDateKey": 20260407,
+      "LastDateKey": 20260407,
+      "RecordCount": 1,
+      "MaxQtyOnHand": null
+    },
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "IG4G13B0",
+      "TransactionType": "IT",
+      "FirstDateKey": 20251201,
+      "LastDateKey": 20251201,
+      "RecordCount": 1,
+      "MaxQtyOnHand": null
+    },
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "IG4G13B0",
+      "TransactionType": "RT",
+      "FirstDateKey": 20251203,
+      "LastDateKey": 20251203,
+      "RecordCount": 1,
+      "MaxQtyOnHand": null
+    },
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "IG4G15A0",
+      "TransactionType": "IA",
+      "FirstDateKey": 20260310,
+      "LastDateKey": 20260310,
+      "RecordCount": 1,
+      "MaxQtyOnHand": null
+    },
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "IG4G15A0",
+      "TransactionType": "IT",
+      "FirstDateKey": 20260317,
+      "LastDateKey": 20260317,
+      "RecordCount": 1,
+      "MaxQtyOnHand": null
+    },
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "ZG8TRANP",
+      "TransactionType": "IC",
+      "FirstDateKey": 20251201,
+      "LastDateKey": 20251201,
+      "RecordCount": 1,
+      "MaxQtyOnHand": null
+    },
+    {
+      "RecordType": "Inventory Transaction",
+      "SourceCode": "e1lsg",
+      "BranchCode": "LT02",
+      "LotNumber": "3375099",
+      "LotStatus": null,
+      "LocationCode": "ZG8TRANP",
+      "TransactionType": "IT",
+      "FirstDateKey": 20251201,
+      "LastDateKey": 20251201,
+      "RecordCount": 2,
+      "MaxQtyOnHand": null
+    }
+  ],
+  "qualification": "Existing matched WO cohort only. Fresh endpoint reads use the saved extract date window. Demand, POs, transit profiles, and source-selection rules are held fixed. No production changes applied."
+}

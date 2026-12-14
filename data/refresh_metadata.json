@@ -1,0 +1,23 @@
+{
+  "platform": "Biosciences",
+  "start_date": "2025-11-29",
+  "lead_time_start_date": "2025-01-01",
+  "service_level_97_z": 1.8808,
+  "service_level_99_z": 2.3263,
+  "minimum_lead_time_records": 10,
+  "safety_stock_reason_method": "variance_share_with_configured_lead_time_reference_v1",
+  "history_rows": 1065524,
+  "current_rows": 3630,
+  "bom_included": true,
+  "wo_lead_time_method": "first_qualifying_inventory_capture",
+  "wo_lead_time_exception_rows": 5542,
+  "po_lead_time_outlier_rows": 1664,
+  "po_lead_time_outlier_rule": {
+    "method": "upper_iqr_with_median_buffer",
+    "multiplier": 3.0,
+    "minimum_records": 20,
+    "minimum_buffer_days": 7.0,
+    "source_selection_count_basis": "all_valid_matched_po_lines"
+  },
+  "refreshed_at_utc": "2026-12-08T18:14:37.770039+00:00"
+}

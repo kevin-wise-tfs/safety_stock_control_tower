@@ -1,0 +1,7 @@
+[
+  {"Code Name":"Lot Status Code","Source System ID":"E1","Code":"M","Description":"Manufacturing Inventory"},
+  {"Code Name":"Transaction Type Code","Source System ID":"E1","Code":"IA","Description":"Inventory Adjustments"},
+  {"Code Name":"Transaction Type Code","Source System ID":"E1","Code":"IC","Description":"Completed W.O.`s To Inventory"},
+  {"Code Name":"Transaction Type Code","Source System ID":"E1","Code":"IT","Description":"Inventory Transfers"},
+  {"Code Name":"Transaction Type Code","Source System ID":"E1","Code":"RT","Description":"InterCompany Invoice"}
+]
